@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <world name="mair_net">
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <gravity>0 0 -9.80665</gravity>
+    <magnetic_field>0.000017 0.000001 -0.000048</magnetic_field>
+    <scene>
+      <ambient>0.58 0.6 0.64 1</ambient>
+      <background>0.7 0.81 0.91 1</background>
+      <shadows>true</shadows>
+      <grid>false</grid>
+    </scene>
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 50 0 0 0</pose>
+      <diffuse>0.86 0.84 0.79 1</diffuse>
+      <specular>0.16 0.16 0.15 1</specular>
+      <direction>0.4 0.3 -1</direction>
+    </light>
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>43 54 32 0 0.405 -2.29</pose>
+        <view_controller>orbit</view_controller>
+      </camera>
+    </gui>
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>42.2944444</latitude_deg>
+      <longitude_deg>-83.7104444</longitude_deg>
+      <elevation>272</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+    <include>
+      <uri>model://mair_net</uri>
+    </include>
+  </world>
+</sdf>
